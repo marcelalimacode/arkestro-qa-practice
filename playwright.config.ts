@@ -52,6 +52,11 @@ export default defineConfig({
       use: { ...devices['Desktop Firefox'] },
     },
 
+    {
+      name: 'api',
+      testDir: './tests/api',
+    },
+
    // {
    //   name: 'webkit',
    //   use: { ...devices['Desktop Safari'] },
